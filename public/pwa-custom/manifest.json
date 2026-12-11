@@ -1,0 +1,17 @@
+{
+  "name": "Ricardio's VPS",
+  "short_name": "VPS 监控",
+  "description": "Cloudflare Server Monitor - 实时服务器状态与性能面板",
+  "id": "/",
+  "lang": "zh-CN",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#f4f5f7",
+  "theme_color": "#f4f5f7",
+  "icons": [
+    { "src": "/pwa-custom/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "/pwa-custom/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "/pwa-custom/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
